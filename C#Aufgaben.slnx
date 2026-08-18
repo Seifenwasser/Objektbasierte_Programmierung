@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="C#Aufgaben/C#Aufgaben.csproj" />
+  <Project Path="MyMath+/MyMath+.csproj" Id="0173125d-a2e2-48b0-94a0-7a22889c64df" />
+  <Project Path="MyMathClass/MyMathClass.csproj" />
+</Solution>
